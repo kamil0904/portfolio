@@ -1,0 +1,87 @@
+<main class="portfolio">
+  <nav class="navbar">
+    <a class="brand" href="#home">Kamil Ahmad</a>
+    <div>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+
+  <section id="home" class="hero section">
+    <div class="hero-content">
+      <p class="eyebrow">{{ domain }}</p>
+      <h1>Senior Angular Developer</h1>
+      <p class="subtitle">
+        I build scalable enterprise web applications, reusable UI frameworks,
+        high-performance dashboards, custom grids and real-time visualization systems.
+      </p>
+      <div class="actions">
+        <a class="btn primary" href="assets/Kamil_Ahmad_CV_2026.pdf" download>Download Resume</a>
+        <!-- <a class="btn secondary" href="mailto:kamilahmed0904@gmail.com">Hire Me</a> -->
+      </div>
+    </div>
+
+    <div class="profile-card">
+      <div class="avatar">KA</div>
+      <h2>Kamil Ahmad</h2>
+      <p>7+ Years Experience</p>
+      <span>Angular • RxJS • AG Grid • Highcharts</span>
+    </div>
+  </section>
+
+  <section id="about" class="section glass">
+    <p class="eyebrow">About Me</p>
+    <h2>Building enterprise-grade frontend systems</h2>
+    <p>
+      I am a Senior Angular Developer with experience in scalable enterprise applications,
+      reusable component libraries, advanced data grid customization, Highcharts dashboards,
+      Leaflet map integrations and performance optimization using RxJS.
+    </p>
+  </section>
+
+  <section id="skills" class="section">
+    <p class="eyebrow">Skills</p>
+    <h2>Technical Expertise</h2>
+    <div class="skill-grid">
+      <span *ngFor="let skill of skills">{{ skill }}</span>
+    </div>
+  </section>
+
+  <section class="section">
+    <p class="eyebrow">Experience</p>
+    <h2>Professional Journey</h2>
+    <div class="timeline">
+      <article *ngFor="let item of experience" class="timeline-card">
+        <h3>{{ item.role }}</h3>
+        <p class="company">{{ item.company }} • {{ item.duration }}</p>
+        <ul>
+          <li *ngFor="let point of item.points">{{ point }}</li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <section id="projects" class="section">
+    <p class="eyebrow">Projects</p>
+    <h2>Featured Work</h2>
+    <div class="project-grid">
+      <article *ngFor="let project of projects" class="project-card">
+        <h3>{{ project.title }}</h3>
+        <p>{{ project.description }}</p>
+        <div class="tags">
+          <span *ngFor="let tech of project.tech">{{ tech }}</span>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="contact" class="section contact glass">
+    <p class="eyebrow">Contact</p>
+    <h2>Let’s build something great</h2>
+   <p>Email: <a href="mailto:kamilahmed0904&#64;gmail.com">kamilahmed0904&#64;gmail.com</a></p>
+    <p>LinkedIn: <a href="https://www.linkedin.com/in/kamil-ahmad-923a6392/" target="_blank">kamil-ahmad-923a6392</a></p>
+    <p>Location: Indore / Jhansi, India</p>
+  </section>
+</main>
